@@ -2,7 +2,7 @@
 
 # I'm Python Backend Developer
 
-- ⚡ Fun fact: I hate running, yet I run regularly.
+- ⚡ Fun fact: I hate running, yet I run regularly
 - 🌱 I’m currently learning: LLM, AI, Playwright and FastAPI
 
 
